@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/tanveer128423/leetcode/tree/master/0179-largest-number) |
 | [0435-non-overlapping-intervals](https://github.com/tanveer128423/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/tanveer128423/leetcode/tree/master/0455-assign-cookies) |
+| [1357-apply-discount-every-n-orders](https://github.com/tanveer128423/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/tanveer128423/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3665-twisted-mirror-path-count](https://github.com/tanveer128423/leetcode/tree/master/3665-twisted-mirror-path-count) |
 ## Two Pointers
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/tanveer128423/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/tanveer128423/leetcode/tree/master/0146-lru-cache) |
 | [0187-repeated-dna-sequences](https://github.com/tanveer128423/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [1357-apply-discount-every-n-orders](https://github.com/tanveer128423/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Sliding Window
 |  |
 | ------- |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/tanveer128423/leetcode/tree/master/0146-lru-cache) |
+| [1357-apply-discount-every-n-orders](https://github.com/tanveer128423/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
 |  |
 | ------- |
