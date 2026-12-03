@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/tanveer128423/leetcode/tree/master/0140-word-break-ii) |
 | [0179-largest-number](https://github.com/tanveer128423/leetcode/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/tanveer128423/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0290-word-pattern](https://github.com/tanveer128423/leetcode/tree/master/0290-word-pattern) |
 ## Matrix
 |  |
 | ------- |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/tanveer128423/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/tanveer128423/leetcode/tree/master/0146-lru-cache) |
 | [0187-repeated-dna-sequences](https://github.com/tanveer128423/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0290-word-pattern](https://github.com/tanveer128423/leetcode/tree/master/0290-word-pattern) |
 | [1357-apply-discount-every-n-orders](https://github.com/tanveer128423/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Sliding Window
 |  |
