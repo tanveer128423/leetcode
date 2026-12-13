@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/tanveer128423/leetcode/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/tanveer128423/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0290-word-pattern](https://github.com/tanveer128423/leetcode/tree/master/0290-word-pattern) |
+| [1844-replace-all-digits-with-characters](https://github.com/tanveer128423/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/tanveer128423/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
 |  |
